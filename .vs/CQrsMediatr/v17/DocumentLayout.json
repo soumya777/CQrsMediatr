@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Learning\\CQrsMediatr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\data\\fakedatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\data\\fakedatastore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\behaviors\\loggingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\behaviors\\loggingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\notifications\\productaddednotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\notifications\\productaddednotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\handlers\\cacheinvalidationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\handlers\\cacheinvalidationhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\handlers\\emailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\handlers\\emailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\handlers\\addproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\handlers\\addproducthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\handlers\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\handlers\\getproductbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\queries\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\queries\\getproductbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\commands\\addproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\commands\\addproductcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\queries\\getproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\queries\\getproductsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\handlers\\getproductshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\handlers\\getproductshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|c:\\projects\\learning\\cqrsmediatr\\cqrsmediatr\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA826006-8550-4A8B-A32B-FE2F5AC430FD}|CQrsMediatr\\CQrsMediatr.csproj|solutionrelative:cqrsmediatr\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoggingBehavior.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Behaviors\\LoggingBehavior.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Behaviors\\LoggingBehavior.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Behaviors\\LoggingBehavior.cs",
+              "RelativeToolTip": "CQrsMediatr\\Behaviors\\LoggingBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:51:08.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmailHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\EmailHandler.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Handlers\\EmailHandler.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\EmailHandler.cs",
+              "RelativeToolTip": "CQrsMediatr\\Handlers\\EmailHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:41:55.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductAddedNotification.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Notifications\\ProductAddedNotification.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Notifications\\ProductAddedNotification.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Notifications\\ProductAddedNotification.cs",
+              "RelativeToolTip": "CQrsMediatr\\Notifications\\ProductAddedNotification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:40:45.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddProductCommand.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Commands\\AddProductCommand.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Commands\\AddProductCommand.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Commands\\AddProductCommand.cs",
+              "RelativeToolTip": "CQrsMediatr\\Commands\\AddProductCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:09:29.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetProductsQuery.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Queries\\GetProductsQuery.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Queries\\GetProductsQuery.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Queries\\GetProductsQuery.cs",
+              "RelativeToolTip": "CQrsMediatr\\Queries\\GetProductsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:05:03.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "CQrsMediatr\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAACgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:57:49.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Program.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Program.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Program.cs",
+              "RelativeToolTip": "CQrsMediatr\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T17:55:46.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FakeDataStore.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Data\\FakeDataStore.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Data\\FakeDataStore.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Data\\FakeDataStore.cs",
+              "RelativeToolTip": "CQrsMediatr\\Data\\FakeDataStore.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwCQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:01:23.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CacheInvalidationHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\CacheInvalidationHandler.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Handlers\\CacheInvalidationHandler.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\CacheInvalidationHandler.cs",
+              "RelativeToolTip": "CQrsMediatr\\Handlers\\CacheInvalidationHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:42:57.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetProductByIdQuery.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Queries\\GetProductByIdQuery.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Queries\\GetProductByIdQuery.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Queries\\GetProductByIdQuery.cs",
+              "RelativeToolTip": "CQrsMediatr\\Queries\\GetProductByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:32:49.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetProductByIdHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\GetProductByIdHandler.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Handlers\\GetProductByIdHandler.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\GetProductByIdHandler.cs",
+              "RelativeToolTip": "CQrsMediatr\\Handlers\\GetProductByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:34:16.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddProductHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\AddProductHandler.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Handlers\\AddProductHandler.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\AddProductHandler.cs",
+              "RelativeToolTip": "CQrsMediatr\\Handlers\\AddProductHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:10:40.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetProductsHandler.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\GetProductsHandler.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Handlers\\GetProductsHandler.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Handlers\\GetProductsHandler.cs",
+              "RelativeToolTip": "CQrsMediatr\\Handlers\\GetProductsHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:06:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Entities\\Product.cs",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Entities\\Product.cs",
+              "RelativeToolTip": "CQrsMediatr\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T18:00:11.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CQrsMediatr\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Projects\\Learning\\CQrsMediatr\\CQrsMediatr\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CQrsMediatr\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-26T17:56:12.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
